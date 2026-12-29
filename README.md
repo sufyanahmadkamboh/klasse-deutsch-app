@@ -9,6 +9,12 @@ A German course app, built like a school. Level A1 is complete: 40 days with 20 
 3. If the phone asks, allow your browser to install apps.
 4. Tap Install.
 
+## Updates
+
+The app tells you when a newer version is out. Tap "Download update" and install it over the old one. Your progress stays.
+
+If you have the very first version (1.0), delete it once before you install this one.
+
 This is a test version. It is not in the Google Play store.
 
 The app is independent and not connected with the Goethe-Institut.
