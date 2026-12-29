@@ -1,6 +1,6 @@
 # Klasse Deutsch
 
-A German course app, built like a school. Level A1 is complete: 40 days with 20 words a day, grammar, tasks and a daily test. A2 to C2 will follow.
+A German course app, built like a school. Levels A1 and A2 are complete: each has 40 days with 20 words a day, grammar, tasks, a daily test, week exams and a final exam. B1 to C2 will follow.
 
 ## [Download for Android](https://github.com/sufyanahmadkamboh/klasse-deutsch-app/releases/latest/download/klasse-deutsch.apk)
 
