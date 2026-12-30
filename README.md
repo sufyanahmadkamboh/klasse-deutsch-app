@@ -1,6 +1,6 @@
 # Klasse Deutsch
 
-A German course app, built like a school. Levels A1, A2, B1 and B2 are ready. Every day has 20 words with pictures, grammar, tasks and a test. There are week exams and a final exam for each level. A1 now has 12 weeks and 1200 words, and the other levels are growing too. C1 and C2 will follow.
+A German course app, built like a school. Levels A1, A2, B1 and B2 are ready. Every day has 20 words with pictures, grammar, tasks and a test. There are week exams and a final exam for each level. There are 5000 word cards in total: A1, A2 and B2 have 12 weeks and 1200 words each, and B1 has 14 weeks and 1400 words. C1 and C2 will follow.
 
 ## [Download for Android](https://github.com/sufyanahmadkamboh/klasse-deutsch-app/releases/latest/download/klasse-deutsch.apk)
 
