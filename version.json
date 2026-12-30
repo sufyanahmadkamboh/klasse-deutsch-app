@@ -1,5 +1,5 @@
 {
-  "build": 120,
-  "version": "2.0",
-  "notes": "New design: easier to use, bigger pictures, and a new Practice page."
+  "build": 121,
+  "version": "2.1",
+  "notes": "The book now shows which level is open."
 }
